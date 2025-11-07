@@ -1,0 +1,343 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Smart Classroom - CR Login</title>
+  <link rel="stylesheet" href="{% static 'css/login.css' %}"> <!-- optional: move CSS to file -->
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #111827;
+      line-height: 1.6;
+    }
+
+    .wrapper { 
+      display: flex; 
+      width: 100%; 
+      height: 100%; 
+      flex-direction: column;
+    }
+    
+    .left-panel {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 40px 30px;
+      background: linear-gradient(135deg, #2563eb, #1e3a8a);
+      color: #fff;
+      text-align: center;
+    }
+    
+    .left-panel h1 { 
+      font-size: 32px; 
+      margin-bottom: 15px; 
+    }
+    
+    .left-panel p { 
+      font-size: 16px; 
+      line-height: 1.6; 
+      max-width: 100%; 
+    }
+
+    .right-panel {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 30px 20px;
+    }
+    
+    .card {
+      background: #fff;
+      padding: 30px 25px;
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+      width: 100%;
+      max-width: 380px;
+      animation: fadeIn 0.6s ease-in-out;
+    }
+    
+    @keyframes fadeIn { 
+      from { opacity: 0; transform: translateY(-15px); } 
+      to { opacity: 1; transform: translateY(0); } 
+    }
+
+    h2 {
+      text-align: center; 
+      margin-bottom: 20px;
+      color: #1e3a8a;
+    }
+    
+    label { 
+      font-size: 14px; 
+      color: #374151; 
+      font-weight: 500; 
+      display: block; 
+      margin-top: 12px; 
+      margin-bottom: 6px; 
+      text-align: left; 
+    }
+    
+    input[type="email"], 
+    input[type="password"] {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      background: #f9fafb;
+      margin-bottom: 16px;
+      transition: 0.2s;
+      font-family: inherit;
+    }
+    
+    input:focus { 
+      border-color: #2563eb; 
+      outline: none; 
+      background: #fff; 
+      box-shadow: 0 0 0 3px rgba(37,99,235,0.2); 
+    }
+    
+    input.error {
+      border-color: #dc2626;
+    }
+    
+    .btn-primary {
+      width: 100%;
+      padding: 12px;
+      background: #2563eb;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: 500;
+      transition: background 0.3s;
+      margin-top: 10px;
+      font-family: inherit;
+    }
+    
+    .btn-primary:hover { 
+      background: #1e4ed8; 
+    }
+    
+    .btn-primary:active {
+      transform: scale(0.98);
+    }
+    
+    .btn-primary.loading {
+      position: relative;
+      color: transparent;
+    }
+    
+    .btn-primary.loading::after {
+      content: "";
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      top: 50%;
+      left: 50%;
+      margin: -10px 0 0 -10px;
+      border: 3px solid rgba(255,255,255,0.3);
+      border-radius: 50%;
+      border-top-color: #fff;
+      animation: spin 1s ease-in-out infinite;
+    }
+    
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+    
+    .error-msg { 
+      color: #dc2626; 
+      font-size: 14px; 
+      margin-top: 10px; 
+      text-align: center; 
+      font-weight: 500;
+      background: #fee2e2;
+      padding: 10px;
+      border-radius: 6px;
+      border-left: 4px solid #dc2626;
+    }
+    
+    .success-msg {
+      color: #059669;
+      font-size: 14px;
+      margin-top: 10px;
+      text-align: center;
+      font-weight: 500;
+      background: #d1fae5;
+      padding: 10px;
+      border-radius: 6px;
+      border-left: 4px solid #059669;
+    }
+    
+    .form-options {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 10px;
+      font-size: 14px;
+    }
+    
+    .remember {
+      display: flex;
+      align-items: center;
+    }
+    
+    .remember input {
+      margin-right: 5px;
+    }
+    
+    .forgot-password {
+      color: #2563eb;
+      text-decoration: none;
+    }
+    
+    .forgot-password:hover {
+      text-decoration: underline;
+    }
+    
+    .csrf-token {
+      display: none; /* Hide the CSRF token input */
+    }
+    
+    /* Demo notification */
+    .notification {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      padding: 15px 20px;
+      background: #10b981;
+      color: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      animation: slideIn 0.3s ease-out;
+      z-index: 1000;
+    }
+    
+    @keyframes slideIn {
+      from { transform: translateX(100px); opacity: 0; }
+      to { transform: translateX(0); opacity: 1; }
+    }
+    
+    /* Responsive design */
+    @media (min-width: 768px) {
+      .wrapper {
+        flex-direction: row;
+      }
+      
+      .left-panel {
+        padding: 60px;
+        text-align: left;
+      }
+      
+      .left-panel h1 { 
+        font-size: 40px; 
+      }
+      
+      .left-panel p { 
+        font-size: 18px; 
+      }
+      
+      .right-panel {
+        padding: 40px;
+      }
+      
+      .card {
+        padding: 40px 35px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="left-panel">
+      <h1>Smart Classroom</h1>
+      <p>Welcome to the Timetable Scheduler — a smarter way to manage classes, labs, and schedules efficiently.</p>
+    </div>
+
+    <div class="right-panel">
+      <div class="card">
+        <h2>Admin Login</h2>
+
+        <!-- Important: action points to cr_login view -->
+        <form id="loginForm" method="POST" action="{% url 'cr_login' %}">
+          {% csrf_token %}
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email" required aria-required="true">
+
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="Enter your password" required aria-required="true">
+
+          <button type="submit" class="btn-primary">Login</button>
+
+          {% if error %}
+            <div class="error-msg">{{ error }}</div>
+          {% endif %}
+
+          <div id="messageContainer" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const loginForm = document.getElementById('loginForm');
+      const submitButton = loginForm.querySelector('.btn-primary');
+      const messageContainer = document.getElementById('messageContainer');
+
+      loginForm.addEventListener('submit', function(e) {
+        e.preventDefault(); // stop default so we can validate first
+
+        // reset UI
+        messageContainer.innerHTML = '';
+        const email = document.getElementById('email');
+        const password = document.getElementById('password');
+        email.classList.remove('error');
+        password.classList.remove('error');
+
+        let isValid = true;
+        if (!email.value || !/\S+@\S+\.\S+/.test(email.value)) {
+          email.classList.add('error');
+          isValid = false;
+        }
+        if (!password.value) {
+          password.classList.add('error');
+          isValid = false;
+        }
+
+        if (!isValid) {
+          const errorMsg = document.createElement('div');
+          errorMsg.className = 'error-msg';
+          errorMsg.textContent = 'Please enter valid credentials';
+          messageContainer.appendChild(errorMsg);
+          return; // do not submit
+        }
+
+        // show loading state, then submit the form to Django
+        submitButton.classList.add('loading');
+        submitButton.disabled = true;
+
+        // submit to server (real authentication handled by cr_login view)
+        loginForm.submit();
+      });
+    });
+  </script>
+</body>
+</html>

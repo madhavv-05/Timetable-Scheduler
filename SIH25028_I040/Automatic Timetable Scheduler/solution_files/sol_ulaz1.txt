@@ -1,0 +1,67 @@
+-------------------------- STATISTICS --------------------------
+
+Hard constraints satisfied: 100.00 %
+Soft constraints satisfied: 22.22 %
+
+TOTAL empty space for all GROUPS and all days: 13
+MAX empty space for GROUP in day: 3
+AVERAGE empty space for GROUPS per week: 2.17
+
+TOTAL empty space for all TEACHERS and all days: 52
+MAX empty space for TEACHER in day: 8
+AVERAGE empty space for TEACHERS per week: 5.20
+
+Free term -> Monday: 16
+
+================================================================================
+                                     DIV-A                                      
+================================================================================
+Time      Monday        Tuesday       Wednesday     Thursday      Friday        
+--------------------------------------------------------------------------------
+9:00      FREE          FREE          PHY BEEE      FREE          EGD           
+10:00     CTPS          FREE          BEEE          FREE          FREE          
+11:00     EGD           EEP           CTPS          EGD           CTPS          
+12:00     EGD           EEP           EEP           FREE          PHY           
+13:00     FREE          CAL           FREE          FREE          PHY           
+14:00     EEP           CAL           IKS           BEEE          FREE          
+15:00     FREE          CAL           CAL           EGD PHY       FREE          
+16:00     FREE          CAL BEEE      LIBRARY       PHY           FREE          
+17:00     FREE          CAL BEEE      LIBRARY       FREE          FREE          
+18:00     FREE          CTPS          FREE          PHY           FREE          
+19:00     FREE          CTPS          BEEE          FREE          EE            
+20:00     FREE          CTPS          COI           FREE          FREE          
+
+================================================================================
+                                     DIV-B                                      
+================================================================================
+Time      Monday        Tuesday       Wednesday     Thursday      Friday        
+--------------------------------------------------------------------------------
+9:00      EGD BEEE      EGD           FREE          CTPS          FREE          
+10:00     BEEE          EGD           CAL           FREE          FREE          
+11:00     PHY           CAL           CAL           PHY           LIBRARY       
+12:00     BEEE          BEEE          IKS           PHY           LIBRARY       
+13:00     CTPS          EGD           PHY           FREE          CAL           
+14:00     FREE          EEP           PHY           FREE          CAL           
+15:00     CAL           EE            EEP           COI           FREE          
+16:00     FREE          CTPS          EEP           CTPS          PHY           
+17:00     FREE          EEP CTPS      FREE          FREE          FREE          
+18:00     FREE          FREE          FREE          FREE          CTPS          
+19:00     EGD           PHY           FREE          FREE          BEEE          
+20:00     FREE          FREE          PHY           FREE          BEEE          
+
+
+========================================================================================================================
+FACULTY ASSIGNMENT DETAILS
+========================================================================================================================
+Sr No.    Subject             Faculty Member (Theory)       Faculty Member (Lab/Tut)      Venue for Lab/Tut   
+------------------------------------------------------------------------------------------------------------------------
+1         BEEE                Dr. Rehan Ahmad               Dr. Rehan Ahmad               BEEE Lab            
+2         EGD                 Dr. Rakesh Chaudhari          Dr. Rakesh Chaudhari          CAD Lab             
+3         IKS                 Prof. Mayuri Jatale           N/A                           N/A                 
+4         CTPS                Dr. Nitin Choubey             Dr. Nitin Choubey             CC-I Lab            
+5         PHY                 Dr. Vivekanand Bagal          Dr. Vivekanand Bagal          Physics Lab         
+6         EEP                 Prof. Sunil Chaudhari         Prof. Sunil Chaudhari         EEW Lab             
+7         CAL                 Dr. Anubhuti Raturi           Dr. Anubhuti Raturi           LR-02, LR-01        
+8         LIBRARY             N/A                           N/A                           N/A                 
+9         COI                 Prof. Jyotsna Chandak         N/A                           N/A                 
+10        EE                  Dr. Rajnish Katarne           N/A                           N/A                 

@@ -1,0 +1,492 @@
+{
+  "Ucionice": {
+    "lecture": ["LR-01", "LR-02"],
+    "physics_lab": ["Physics Lab"],
+    "bee_lab": ["BEEE Lab"],
+    "computer_lab": ["CC-I Lab"],
+    "cad_lab": ["CAD Lab"],
+    "electronics_lab": ["EEW Lab"]
+  },
+  "Casovi": [
+    {
+      "Predmet": "CTPS",
+      "Tip": "P",
+      "Nastavnik": "Dr. Nitin Choubey",
+      "Grupe": ["A1"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "EEP",
+      "Tip": "P",
+      "Nastavnik": "Prof. Sunil Chaudhari",
+      "Grupe": ["A2"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "CAL",
+      "Tip": "P",
+      "Nastavnik": "Dr. Anubhuti Raturi",
+      "Grupe": ["Div-A"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "CTPS",
+      "Tip": "P",
+      "Nastavnik": "Dr. Nitin Choubey",
+      "Grupe": ["Div-A"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "EEP",
+      "Tip": "P",
+      "Nastavnik": "Prof. Sunil Chaudhari",
+      "Grupe": ["A1"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "EGD",
+      "Tip": "P",
+      "Nastavnik": "Dr. Rakesh Chaudhari",
+      "Grupe": ["A2"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "PHY",
+      "Tip": "P",
+      "Nastavnik": "Dr. Vivekanand Bagal",
+      "Grupe": ["A1"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "CTPS",
+      "Tip": "P",
+      "Nastavnik": "Dr. Nitin Choubey",
+      "Grupe": ["A2"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "LIBRARY",
+      "Tip": "O",
+      "Nastavnik": "Library",
+      "Grupe": ["Div-A"],
+      "Ucionica": "lecture",
+      "Trajanje": "2"
+    },
+    {
+      "Predmet": "EGD",
+      "Tip": "P",
+      "Nastavnik": "Dr. Rakesh Chaudhari",
+      "Grupe": ["Div-A"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "BEEE",
+      "Tip": "P",
+      "Nastavnik": "Dr. Rehan Ahmad",
+      "Grupe": ["A1"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "PHY",
+      "Tip": "P",
+      "Nastavnik": "Dr. Vivekanand Bagal",
+      "Grupe": ["A2"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "EGD",
+      "Tip": "P",
+      "Nastavnik": "Dr. Rakesh Chaudhari",
+      "Grupe": ["A1"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "BEEE",
+      "Tip": "P",
+      "Nastavnik": "Dr. Rehan Ahmad",
+      "Grupe": ["A2"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "PHY",
+      "Tip": "P",
+      "Nastavnik": "Dr. Vivekanand Bagal",
+      "Grupe": ["Div-B"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "BEEE",
+      "Tip": "P",
+      "Nastavnik": "Dr. Rehan Ahmad",
+      "Grupe": ["Div-A"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "CTPS",
+      "Tip": "P",
+      "Nastavnik": "Dr. Nitin Choubey",
+      "Grupe": ["Div-A"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "IKS",
+      "Tip": "P",
+      "Nastavnik": "Prof. Mayuri Jatale",
+      "Grupe": ["Div-A"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "BEEE",
+      "Tip": "P",
+      "Nastavnik": "Dr. Rehan Ahmad",
+      "Grupe": ["Div-A"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "EE",
+      "Tip": "P",
+      "Nastavnik": "Dr. Rajnish Katarne",
+      "Grupe": ["Div-A"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "CAL",
+      "Tip": "P",
+      "Nastavnik": "Dr. Anubhuti Raturi",
+      "Grupe": ["Div-A"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "PHY",
+      "Tip": "P",
+      "Nastavnik": "Dr. Vivekanand Bagal",
+      "Grupe": ["Div-A"],
+      "Ucionica": "lecture",
+      "Trajanje": "2"
+    },
+    {
+      "Predmet": "COI",
+      "Tip": "P",
+      "Nastavnik": "Prof. Jyotsna Chandak",
+      "Grupe": ["Div-A"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "CAL",
+      "Tip": "V",
+      "Nastavnik": "Dr. Anubhuti Raturi",
+      "Grupe": ["A1"],
+      "Ucionica": "lecture",
+      "Trajanje": "2"
+    },
+    {
+      "Predmet": "CAL",
+      "Tip": "V",
+      "Nastavnik": "Dr. Anubhuti Raturi",
+      "Grupe": ["A2"],
+      "Ucionica": "lecture",
+      "Trajanje": "2"
+    },
+    {
+      "Predmet": "PHY",
+      "Tip": "V",
+      "Nastavnik": "Dr. Vivekanand Bagal",
+      "Grupe": ["Div-A"],
+      "Ucionica": "physics_lab",
+      "Trajanje": "2"
+    },
+    {
+      "Predmet": "BEEE",
+      "Tip": "V",
+      "Nastavnik": "Dr. Rehan Ahmad",
+      "Grupe": ["Div-A"],
+      "Ucionica": "bee_lab",
+      "Trajanje": "2"
+    },
+    {
+      "Predmet": "CTPS",
+      "Tip": "V",
+      "Nastavnik": "Dr. Nitin Choubey",
+      "Grupe": ["Div-A"],
+      "Ucionica": "computer_lab",
+      "Trajanje": "2"
+    },
+    {
+      "Predmet": "EGD",
+      "Tip": "V",
+      "Nastavnik": "Dr. Rakesh Chaudhari",
+      "Grupe": ["Div-A"],
+      "Ucionica": "cad_lab",
+      "Trajanje": "2"
+    },
+    {
+      "Predmet": "EEP",
+      "Tip": "V",
+      "Nastavnik": "Prof. Sunil Chaudhari",
+      "Grupe": ["Div-A"],
+      "Ucionica": "electronics_lab",
+      "Trajanje": "2"
+    },
+    {
+      "Predmet": "CAL",
+      "Tip": "P",
+      "Nastavnik": "Dr. Anubhuti Raturi",
+      "Grupe": ["Div-B"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "CTPS",
+      "Tip": "P",
+      "Nastavnik": "Dr. Nitin Choubey",
+      "Grupe": ["Div-B"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "EGD",
+      "Tip": "P",
+      "Nastavnik": "Dr. Rakesh Chaudhari",
+      "Grupe": ["Div-B"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "PHY",
+      "Tip": "P",
+      "Nastavnik": "Dr. Vivekanand Bagal",
+      "Grupe": ["Div-B"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "BEEE",
+      "Tip": "P",
+      "Nastavnik": "Dr. Rehan Ahmad",
+      "Grupe": ["Div-B"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "CTPS",
+      "Tip": "P",
+      "Nastavnik": "Dr. Nitin Choubey",
+      "Grupe": ["Div-B"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "IKS",
+      "Tip": "P",
+      "Nastavnik": "Prof. Mayuri Jatale",
+      "Grupe": ["Div-B"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "BEEE",
+      "Tip": "P",
+      "Nastavnik": "Dr. Rehan Ahmad",
+      "Grupe": ["Div-B"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "EE",
+      "Tip": "P",
+      "Nastavnik": "Dr. Rajnish Katarne",
+      "Grupe": ["Div-B"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "CAL",
+      "Tip": "P",
+      "Nastavnik": "Dr. Anubhuti Raturi",
+      "Grupe": ["Div-B"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "PHY",
+      "Tip": "P",
+      "Nastavnik": "Dr. Vivekanand Bagal",
+      "Grupe": ["Div-B"],
+      "Ucionica": "lecture",
+      "Trajanje": "2"
+    },
+    {
+      "Predmet": "COI",
+      "Tip": "P",
+      "Nastavnik": "Prof. Jyotsna Chandak",
+      "Grupe": ["Div-B"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "CTPS",
+      "Tip": "P",
+      "Nastavnik": "Dr. Nitin Choubey",
+      "Grupe": ["B1"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "EEP",
+      "Tip": "P",
+      "Nastavnik": "Prof. Sunil Chaudhari",
+      "Grupe": ["B2"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "EEP",
+      "Tip": "P",
+      "Nastavnik": "Prof. Sunil Chaudhari",
+      "Grupe": ["B1"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "EGD",
+      "Tip": "P",
+      "Nastavnik": "Dr. Rakesh Chaudhari",
+      "Grupe": ["B2"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "PHY",
+      "Tip": "P",
+      "Nastavnik": "Dr. Vivekanand Bagal",
+      "Grupe": ["B1"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "CTPS",
+      "Tip": "P",
+      "Nastavnik": "Dr. Nitin Choubey",
+      "Grupe": ["B2"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "LIBRARY",
+      "Tip": "O",
+      "Nastavnik": "Library",
+      "Grupe": ["Div-B"],
+      "Ucionica": "lecture",
+      "Trajanje": "2"
+    },
+    {
+      "Predmet": "BEEE",
+      "Tip": "P",
+      "Nastavnik": "Dr. Rehan Ahmad",
+      "Grupe": ["B1"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "PHY",
+      "Tip": "P",
+      "Nastavnik": "Dr. Vivekanand Bagal",
+      "Grupe": ["B2"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "EGD",
+      "Tip": "P",
+      "Nastavnik": "Dr. Rakesh Chaudhari",
+      "Grupe": ["B1"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "BEEE",
+      "Tip": "P",
+      "Nastavnik": "Dr. Rehan Ahmad",
+      "Grupe": ["B2"],
+      "Ucionica": "lecture",
+      "Trajanje": "1"
+    },
+    {
+      "Predmet": "CAL",
+      "Tip": "V",
+      "Nastavnik": "Dr. Anubhuti Raturi",
+      "Grupe": ["B1"],
+      "Ucionica": "lecture",
+      "Trajanje": "2"
+    },
+    {
+      "Predmet": "CAL",
+      "Tip": "V",
+      "Nastavnik": "Dr. Anubhuti Raturi",
+      "Grupe": ["B2"],
+      "Ucionica": "lecture",
+      "Trajanje": "2"
+    },
+    {
+      "Predmet": "PHY",
+      "Tip": "V",
+      "Nastavnik": "Dr. Vivekanand Bagal",
+      "Grupe": ["Div-B"],
+      "Ucionica": "physics_lab",
+      "Trajanje": "2"
+    },
+    {
+      "Predmet": "BEEE",
+      "Tip": "V",
+      "Nastavnik": "Dr. Rehan Ahmad",
+      "Grupe": ["Div-B"],
+      "Ucionica": "bee_lab",
+      "Trajanje": "2"
+    },
+    {
+      "Predmet": "CTPS",
+      "Tip": "V",
+      "Nastavnik": "Dr. Nitin Choubey",
+      "Grupe": ["Div-B"],
+      "Ucionica": "computer_lab",
+      "Trajanje": "2"
+    },
+    {
+      "Predmet": "EGD",
+      "Tip": "V",
+      "Nastavnik": "Dr. Rakesh Chaudhari",
+      "Grupe": ["Div-B"],
+      "Ucionica": "cad_lab",
+      "Trajanje": "2"
+    },
+    {
+      "Predmet": "EEP",
+      "Tip": "V",
+      "Nastavnik": "Prof. Sunil Chaudhari",
+      "Grupe": ["Div-B"],
+      "Ucionica": "electronics_lab",
+      "Trajanje": "2"
+    }
+  ]
+}
