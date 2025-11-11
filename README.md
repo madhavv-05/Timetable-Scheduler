@@ -248,4 +248,3 @@ This project showcases an ideal blend of **machine intelligence**, **web enginee
 
 
 
-⭐ *Developed for Smart India Hackathon 2025 — by Team I040* ⭐
